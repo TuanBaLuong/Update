@@ -3,11 +3,9 @@
    <Project>
     <AppCode>TaxSoft</AppCode>
     <AppName>Phần mềm tải xử lý hoá đơn điện tử</AppName>
-    <Version>1.0.2.4</Version>
+    <Version>1.0.2.5</Version>
     <Description> 
-		Fix lỗi tải thêm lỗi không mở được app.
-		Tăng tốc độ tải file lên.
-		fix lỗi số tiền bằng app Fix trong bộ cài.
+		Bỏ captcha máy tính tiền 12/12/2026
 </Description>
     <Link>https://quanlyhoadon.com.vn/Tool/TaxSoft/Update/TaxSoft.zip</Link>
   </Project>
